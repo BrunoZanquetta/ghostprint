@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ghostprint · Você não é anônimo</title>
+  <meta name="description" content="Sem cookies, sem login, sem permissão. Veja a identidade única que seu navegador entrega a qualquer site — e o que um rastreador deduz sobre você." />
+  <meta name="theme-color" content="#050607" />
+  <meta property="og:title" content="Ghostprint · Você não é anônimo" />
+  <meta property="og:description" content="Seu navegador tem uma digital. Descubra a sua em 4 segundos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zatabits.com.br/ghostprint/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://zatabits.com.br/ghostprint/assets/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ghostprint: você não é anônimo" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://zatabits.com.br/ghostprint/assets/img/og.png" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="assets/css/app.css" />
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <!-- Icon sprite (no emoji, vector only) -->
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 18v3M10 18v3M14 18v3M18 18v3"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="12" r="2"/></symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h3l3-8 4 16 4-12 2 4h4"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+      <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+      <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></symbol>
+      <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></symbol>
+      <symbol id="i-lang" viewBox="0 0 24 24"><path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-cookie" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5h.01M16 15.5h.01M12 12h.01M11 17h.01M7 14h.01"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7l10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+      <symbol id="i-fp" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4M14 13.12c0 2.38 0 6.38-1 8.88M17.29 21.02c.12-.6.43-2.3.5-3.02M2 12a10 10 0 0 1 18-6M2 16h.01M21.8 16c.2-2 .131-5.354 0-6M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2M8.65 22c.21-.66.45-1.32.57-2M9 6.8a6 6 0 0 1 9 5.2v2"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+      <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+      <symbol id="i-voice" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></symbol>
+      <symbol id="i-disk" viewBox="0 0 24 24"><path d="M22 12H2M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11zM6 16h.01M10 16h.01"/></symbol>
+      <symbol id="i-browser" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+      <symbol id="i-sigma" viewBox="0 0 24 24"><path d="M18 7V4H6l6 8-6 8h12v-3"/></symbol>
+      <symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-net" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 11l10-5M7 13l10 5"/></symbol>
+      <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7.5 7-13a7 7 0 0 0-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 12h10"/></symbol>
+      <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14L21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></symbol>
+      <symbol id="i-incognito" viewBox="0 0 24 24"><path d="M3 11h18M5 11l2-6h10l2 6"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M10 17h4"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="a11y.skip">Pular para o conteúdo</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Ghostprint">
+      <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fp"/></svg>
+      <span class="brand__name">ghostprint</span>
+      <span class="brand__by">/ zatabits</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#how" data-i18n="nav.how">Como funciona</a>
+      <a href="#defense" data-i18n="nav.defense">Defesa</a>
+      <a href="#privacy" data-i18n="nav.privacy">Privacidade</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Laboratório de browser fingerprinting</span></p>
+        <h1 class="hero__title">
+          <span class="line"><span data-i18n="hero.t1">Você não é</span></span>
+          <span class="line"><em data-i18n="hero.t2">anônimo.</em></span>
+        </h1>
+        <p class="hero__lead" data-i18n="hero.lead">Sem cookies, sem login, sem pedir permissão. Em 4 segundos seu navegador entrega uma identidade única — e qualquer site pode lê-la. Veja o que ele está dizendo sobre você.</p>
+        <div class="hero__cta">
+          <button type="button" class="btn btn--acid" id="scanBtn">
+            <svg class="ico" aria-hidden="true"><use href="#i-scan"/></svg>
+            <span data-i18n="hero.cta">Iniciar varredura</span>
+            <svg class="ico ico--arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <a class="btn btn--ghost" href="#how" data-i18n="hero.cta2">Como funciona</a>
+        </div>
+        <ul class="hero__facts" aria-label="Facts">
+          <li><strong>0</strong><span data-i18n="hero.f1">cookies</span></li>
+          <li><strong>0</strong><span data-i18n="hero.f2">permissões</span></li>
+          <li><strong>24</strong><span data-i18n="hero.f3">sinais coletados</span></li>
+          <li><strong>100%</strong><span data-i18n="hero.f4">no seu navegador</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="print" id="heroPrint">
+          <span class="print__corner print__corner--tl"></span>
+          <span class="print__corner print__corner--tr"></span>
+          <span class="print__corner print__corner--bl"></span>
+          <span class="print__corner print__corner--br"></span>
+          <svg class="print__svg" viewBox="0 0 200 240"></svg>
+          <div class="print__beam"></div>
+          <span class="print__tag print__tag--a mono" data-i18n="hero.tagA">SUJEITO: DESCONHECIDO</span>
+          <span class="print__tag print__tag--b mono" id="heroHash">0x····················</span>
+          <span class="print__tag print__tag--c mono" data-i18n="hero.tagC">AGUARDANDO VARREDURA</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>CANVAS</span><span>WEBGL</span><span>AUDIOCONTEXT</span><span>FONTS</span><span>CLIENT HINTS</span><span>WEBRTC</span><span>TIMEZONE</span><span>KEYBOARD MAP</span><span>SPEECH VOICES</span><span>BATTERY</span><span>HARDWARE</span><span>MEDIA QUERIES</span>
+        <span>CANVAS</span><span>WEBGL</span><span>AUDIOCONTEXT</span><span>FONTS</span><span>CLIENT HINTS</span><span>WEBRTC</span><span>TIMEZONE</span><span>KEYBOARD MAP</span><span>SPEECH VOICES</span><span>BATTERY</span><span>HARDWARE</span><span>MEDIA QUERIES</span>
+      </div>
+    </div>
+
+    <!-- SCAN OVERLAY -->
+    <section class="scan" id="scan" role="dialog" aria-modal="true" aria-labelledby="scanTitle" hidden>
+      <div class="scan__inner">
+        <div class="scan__left">
+          <p class="eyebrow"><span class="eyebrow__dot eyebrow__dot--live" aria-hidden="true"></span><span id="scanTitle" data-i18n="scan.title">Varredura em andamento</span></p>
+          <ol class="scan__log mono" id="scanLog" role="log" aria-live="polite"></ol>
+        </div>
+        <div class="scan__right">
+          <div class="print print--scan">
+            <span class="print__corner print__corner--tl"></span>
+            <span class="print__corner print__corner--tr"></span>
+            <span class="print__corner print__corner--bl"></span>
+            <span class="print__corner print__corner--br"></span>
+            <svg class="print__svg" id="scanPrint" viewBox="0 0 200 240"></svg>
+            <div class="print__beam print__beam--fast"></div>
+          </div>
+        </div>
+        <div class="scan__foot">
+          <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="scanProgress"><span class="progress__bar" id="scanBar"></span></div>
+          <span class="mono scan__pct" id="scanPct">00%</span>
+          <button type="button" class="btn btn--ghost btn--sm" id="skipBtn" data-i18n="scan.skip">Pular animação</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="results" id="results" hidden>
+      <div class="wrap">
+        <div class="idcard reveal">
+          <div class="idcard__print">
+            <span class="print__corner print__corner--tl"></span>
+            <span class="print__corner print__corner--tr"></span>
+            <span class="print__corner print__corner--bl"></span>
+            <span class="print__corner print__corner--br"></span>
+            <svg class="print__svg" id="idPrint" viewBox="0 0 200 240" role="img" aria-label="Your unique fingerprint pattern"></svg>
+          </div>
+          <div class="idcard__body">
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="res.eyebrow">Sua identidade fantasma</span></p>
+            <h2 class="idcard__title" id="resultsTitle" tabindex="-1"><span data-i18n="res.title">Seu navegador é</span> <em id="verdict">único</em></h2>
+            <p class="idcard__hash mono" id="ghostId" aria-label="Ghost ID"></p>
+            <dl class="metrics">
+              <div class="metric"><dt data-i18n="res.m1">Entropia</dt><dd><span class="mono" id="mBits">0</span><small data-i18n="res.bits">bits</small></dd></div>
+              <div class="metric"><dt data-i18n="res.m2">Identificável entre</dt><dd><span class="mono" id="mOneIn">1</span><small data-i18n="res.browsers">navegadores</small></dd></div>
+              <div class="metric"><dt data-i18n="res.m3">Sinais expostos</dt><dd><span class="mono" id="mSignals">0</span><small>/ 24</small></dd></div>
+              <div class="metric"><dt data-i18n="res.m4">Vezes visto</dt><dd><span class="mono" id="mSeen">1</span><small id="mSeenSrc" data-i18n="res.local">local</small></dd></div>
+            </dl>
+            <div class="idcard__actions">
+              <button type="button" class="btn btn--acid btn--sm" id="copyBtn"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="res.copy">Copiar resultado</span></button>
+              <button type="button" class="btn btn--ghost btn--sm" id="rescanBtn"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg><span data-i18n="res.rescan">Escanear de novo</span></button>
+              <button type="button" class="btn btn--danger btn--sm" id="forgetBtn"><svg class="ico" aria-hidden="true"><use href="#i-trash"/></svg><span data-i18n="res.forget">Esquecer-me</span></button>
+            </div>
+            <p class="toast mono" id="toast" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="challenge reveal" id="challenge">
+          <svg class="challenge__icon" aria-hidden="true"><use href="#i-incognito"/></svg>
+          <div>
+            <h3 class="challenge__title" id="chTitle"></h3>
+            <p class="challenge__text" id="chText"></p>
+          </div>
+        </div>
+
+        <div class="block reveal">
+          <div class="block__head">
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="dos.eyebrow">Motor de inferência</span></p>
+            <h2 class="block__title"><span data-i18n="dos.t1">O que um rastreador</span> <em data-i18n="dos.t2">deduz</em> <span data-i18n="dos.t3">sobre você</span></h2>
+            <p class="block__lead" data-i18n="dos.lead">Nenhum dado pessoal foi pedido. Tudo abaixo foi inferido cruzando sinais técnicos — exatamente como redes de anúncios e antifraude fazem.</p>
+          </div>
+          <ol class="dossier" id="dossier"></ol>
+        </div>
+
+        <div class="block reveal">
+          <div class="block__head block__head--row">
+            <div>
+              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="sig.eyebrow">Evidências</span></p>
+              <h2 class="block__title"><span data-i18n="sig.t1">Os sinais que</span> <em data-i18n="sig.t2">te entregam</em></h2>
+            </div>
+            <div class="filters" role="group" aria-label="Filter" id="filters">
+              <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="f.all">Todos</button>
+              <button type="button" class="chip" data-filter="hardware" aria-pressed="false" data-i18n="f.hardware">Hardware</button>
+              <button type="button" class="chip" data-filter="software" aria-pressed="false" data-i18n="f.software">Software</button>
+              <button type="button" class="chip" data-filter="locale" aria-pressed="false" data-i18n="f.locale">Local</button>
+              <button type="button" class="chip" data-filter="privacy" aria-pressed="false" data-i18n="f.privacy">Privacidade</button>
+            </div>
+          </div>
+          <div class="signals" id="signals"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <div class="block__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="how.eyebrow">Como funciona</span></p>
+          <h2 class="block__title"><span data-i18n="how.t1">Cookies são coisa do</span> <em data-i18n="how.t2">passado.</em></h2>
+          <p class="block__lead" data-i18n="how.lead">Bloquear cookies não te torna invisível. Fingerprinting identifica o dispositivo pela forma como ele funciona — e não deixa nada salvo para você apagar.</p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__n mono">01</span>
+            <svg class="step__ico" aria-hidden="true"><use href="#i-layers"/></svg>
+            <h3 data-i18n="how.s1t">Coleta silenciosa</h3>
+            <p data-i18n="how.s1d">APIs comuns do navegador revelam GPU, fontes instaladas, fuso, idiomas, teclado e como seu hardware desenha pixels e processa áudio.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n mono">02</span>
+            <svg class="step__ico" aria-hidden="true"><use href="#i-sigma"/></svg>
+            <h3 data-i18n="how.s2t">Entropia somada</h3>
+            <p data-i18n="how.s2d">Cada sinal sozinho é comum. Juntos, os bits se multiplicam: 33 bits bastam para distinguir cada pessoa do planeta.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n mono">03</span>
+            <svg class="step__ico" aria-hidden="true"><use href="#i-fp"/></svg>
+            <h3 data-i18n="how.s3t">Identidade persistente</h3>
+            <p data-i18n="how.s3d">O hash resultante sobrevive a limpeza de cookies, janelas anônimas e VPNs. Você leva sua digital para todo site que visita.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DEFENSE -->
+    <section class="defense" id="defense">
+      <div class="wrap">
+        <div class="block__head reveal">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="def.eyebrow">Defesa</span></p>
+          <h2 class="block__title"><span data-i18n="def.t1">Como</span> <em data-i18n="def.t2">desaparecer</em> <span data-i18n="def.t3">na multidão</span></h2>
+          <p class="block__lead" data-i18n="def.lead">O paradoxo: cada extensão de privacidade extra te deixa mais raro. A defesa real é parecer igual a todo mundo — ou embaralhar os sinais a cada visita.</p>
+        </div>
+        <div class="audit reveal" id="audit" hidden>
+          <div class="audit__score">
+            <svg class="gauge" viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="gauge__track" cx="60" cy="60" r="52"/>
+              <circle class="gauge__fill" id="gaugeFill" cx="60" cy="60" r="52" pathLength="100"/>
+            </svg>
+            <div class="audit__num"><span class="mono" id="scoreNum">0</span><small>/100</small></div>
+            <p class="audit__label" data-i18n="def.score">Índice de blindagem</p>
+          </div>
+          <ul class="audit__list" id="auditList"></ul>
+        </div>
+        <div class="tips">
+          <article class="tip reveal"><svg class="tip__ico" aria-hidden="true"><use href="#i-shield"/></svg><h3 data-i18n="tip1.t">Tor Browser</h3><p data-i18n="tip1.d">Todos os usuários parecem idênticos: mesma janela, mesmas fontes, mesmo canvas. A multidão é a camuflagem.</p></article>
+          <article class="tip reveal"><svg class="tip__ico" aria-hidden="true"><use href="#i-refresh"/></svg><h3 data-i18n="tip2.t">Brave · Farbling</h3><p data-i18n="tip2.d">Injeta ruído imperceptível em canvas, áudio e WebGL. Sua digital muda a cada sessão e a cada site.</p></article>
+          <article class="tip reveal"><svg class="tip__ico" aria-hidden="true"><use href="#i-lock"/></svg><h3 data-i18n="tip3.t">Firefox · resistFingerprinting</h3><p data-i18n="tip3.d">Ative privacy.resistFingerprinting em about:config: padroniza fuso, fontes, tela e user-agent.</p></article>
+          <article class="tip reveal"><svg class="tip__ico" aria-hidden="true"><use href="#i-ban"/></svg><h3 data-i18n="tip4.t">Menos é mais</h3><p data-i18n="tip4.d">Fontes raras, extensões exóticas e configurações únicas são combustível. Padrão de fábrica é anonimato.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="privacy" id="privacy">
+      <div class="wrap privacy__grid reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span><span data-i18n="priv.eyebrow">Transparência</span></p>
+          <h2 class="block__title"><span data-i18n="priv.t1">Feito por quem</span> <em data-i18n="priv.t2">defende</em></h2>
+        </div>
+        <ul class="privacy__list">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="priv.l1">Todas as sondas rodam no seu navegador. Os valores brutos nunca saem do seu dispositivo.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="priv.l2">O servidor recebe apenas hashes SHA-256, que ainda são re-assinados com HMAC e um segredo do servidor.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="priv.l3">Sem IP, sem cookies, sem analytics de terceiros. Política CSP estrita.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="priv.l4">Botão "Esquecer-me" apaga seu registro na hora (LGPD, art. 18).</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__brand"><svg class="ico" aria-hidden="true"><use href="#i-fp"/></svg> ghostprint <span class="mono">v1.0</span></p>
+      <p class="footer__by"><span data-i18n="foot.by">Projetado e construído por</span> <a href="https://brunozanquetta.zatabits.com.br" rel="noopener">Bruno Zanquetta <svg class="ico ico--xs" aria-hidden="true"><use href="#i-ext"/></svg></a></p>
+      <p class="footer__note mono" data-i18n="foot.note">Projeto educacional de segurança · Full Stack & Cybersecurity</p>
+    </div>
+  </footer>
+</body>
+</html>
